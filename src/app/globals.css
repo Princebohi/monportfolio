@@ -1,0 +1,11 @@
+/* src/app/globals.css */
+
+@import "tailwindcss";
+
+body {
+  /* Applique la couleur de fond basée sur la variable CSS (blanche ou noire) */
+  background: #0a0a0a; 
+  /* Applique la couleur du texte basée sur la variable CSS */
+  color:  #ededed;
+  font-family: Arial, Helvetica, sans-serif;
+}
