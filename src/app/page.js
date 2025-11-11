@@ -10,7 +10,7 @@ import Contact from './Components/Contact';
 
 export default function Home() {
   return (
-    <div className=" space-y-10 py-10"> {/* Espacement vertical entre les sections */}
+    <div className=" space-y-15 py-10"> {/* Espacement vertical entre les sections */}
 
       <section id="accueil">
         <Hero />

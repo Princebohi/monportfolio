@@ -5,7 +5,7 @@ import { Github, Linkedin, Mail, ArrowDown } from 'lucide-react'; // Icônes de 
 
 export default function Hero() {
   return (
-    <section className="relative flex flex-col items-center justify-center text-center sm:pb-20 md:pb-50 md:px-8">
+    <section className="relative flex flex-col items-center justify-center text-center pb-20 md:pb-30 md:px-8">
       {/* Contenu principal du Hero */}
       <div className="max-w-4xl mx-auto z-10">
         {/* Titre principal */}
